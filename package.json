@@ -1,0 +1,55 @@
+{
+  "name": "@datadock-labs/bola-ssrf-oauth-gate",
+  "version": "1.0.0",
+  "description": "Offline OWASP API1 BOLA/IDOR, API7 SSRF, OAuth 2.1, JWT, CORS, Mass-Assignment & CSRF security CI gate. Zero deps, zero egress.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DataDock Labs",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "bola-ssrf-oauth-gate": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "bola",
+    "idor",
+    "ssrf",
+    "oauth2",
+    "oauth21",
+    "pkce",
+    "jwt",
+    "owasp-api",
+    "mass-assignment",
+    "open-redirect",
+    "csrf",
+    "cors",
+    "sarif",
+    "github-action",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datadock-labs/bola-ssrf-oauth-gate.git"
+  },
+  "homepage": "https://datadock-labs.github.io/",
+  "bugs": {
+    "url": "https://datadock-labs.github.io/support.html"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
